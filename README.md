@@ -2,7 +2,7 @@
 
 Lightweight log analysis and anomaly detection for defensive operations.
 
-> Status: active development / v0.4 release hardening
+> Status: v0.4.0 released — see the [v0.4.0 release](https://github.com/REV3R5ED/LogLens/releases/tag/v0.4.0). Active development continues on main.
 
 ## Why LogLens
 
@@ -40,6 +40,9 @@ Current capabilities:
 ## Quick start
 
 ```bash
+# Install the published v0.4.0 release wheel:
+python -m pip install https://github.com/REV3R5ED/LogLens/releases/download/v0.4.0/loglens-0.4.0-py3-none-any.whl
+# ...or install from source for development:
 python -m pip install -e .
 loglens analyze /path/to/app.log
 python -m loglens analyze /path/to/app.log   # module entry point also works
