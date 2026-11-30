@@ -51,7 +51,7 @@ jobs:
           printf '%s\n' '2026-09-22T00:00:00Z INFO release smoke test' > /tmp/loglens-release-smoke.log
           loglens analyze /tmp/loglens-release-smoke.log --format text --json
       - name: Preserve validated release artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: loglens-release-${{ github.ref_name }}
           path: dist/*
